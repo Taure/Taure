@@ -9,11 +9,8 @@ A full-stack Erlang web platform — framework, real-time views, database layer,
 | Project | Description | Hex |
 |---------|-------------|-----|
 | [Nova](https://github.com/novaframework/nova) | Web framework built on Cowboy | [![Hex](https://img.shields.io/hexpm/v/nova.svg)](https://hex.pm/packages/nova) |
-| [Arizona Core](https://github.com/Taure/arizona_core) | Real-time LiveView engine with compile-time template optimization | — |
-| [Arizona Nova](https://github.com/Taure/arizona_nova) | Arizona LiveView integration for Nova | — |
 | [Kura](https://github.com/Taure/kura) | Database layer (Ecto-equivalent for Erlang) | [![Hex](https://img.shields.io/hexpm/v/kura.svg)](https://hex.pm/packages/kura) |
 | [Hikyaku](https://github.com/Taure/hikyaku) | Email delivery with pluggable adapters | [![Hex](https://img.shields.io/hexpm/v/hikyaku.svg)](https://hex.pm/packages/hikyaku) |
-| [routing_tree](https://github.com/novaframework/routing_tree) | Trie-based HTTP router | [![Hex](https://img.shields.io/hexpm/v/routing_tree.svg)](https://hex.pm/packages/routing_tree) |
 
 ## Tooling
 
