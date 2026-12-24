@@ -1,40 +1,29 @@
 # Daniel Widgren
 
-Erlang/OTP developer building the Nova web ecosystem. Based in Uppsala, Sweden.
+I build production tooling for Erlang/OTP: a web framework, a database layer, a job queue and the CI and supply-chain tools around them. Uppsala, Sweden. [Widgrens IT](https://widgrensit.com).
 
-## Nova Ecosystem
+## The stack
 
-A full-stack Erlang web platform — framework, real-time views, database layer, and tooling:
+| Project | What it is |
+| --- | --- |
+| [Nova](https://github.com/novaframework/nova) | Web framework on Cowboy |
+| [Kura](https://github.com/Taure/kura) | Ecto-style database layer: schemas, changesets, queries, migrations. PostgreSQL and SQLite |
+| [Shigoto](https://github.com/Taure/shigoto) | PostgreSQL job queue: retries, cron, unique jobs, batches. No Redis |
+| [minato](https://github.com/Taure/minato) | PostgreSQL client, pure Erlang |
+| [asobi](https://github.com/widgrensit/asobi) | Multiplayer game backend built on all of the above |
 
-| Project | Description | Hex |
-|---------|-------------|-----|
-| [Nova](https://github.com/novaframework/nova) | Web framework built on Cowboy | [![Hex](https://img.shields.io/hexpm/v/nova.svg)](https://hex.pm/packages/nova) |
-| [Kura](https://github.com/Taure/kura) | Database layer (Ecto-equivalent for Erlang) | [![Hex](https://img.shields.io/hexpm/v/kura.svg)](https://hex.pm/packages/kura) |
-| [Hikyaku](https://github.com/Taure/hikyaku) | Email delivery with pluggable adapters | [![Hex](https://img.shields.io/hexpm/v/hikyaku.svg)](https://hex.pm/packages/hikyaku) |
+## Tools
 
-## Tooling
+| Project | What it is |
+| --- | --- |
+| [rebar3_audit](https://github.com/Taure/rebar3_audit) | Check dependencies against the GitHub Advisory Database |
+| [rebar3_mutate](https://github.com/Taure/rebar3_mutate) | Mutation testing: does your test suite notice when the code changes? |
+| [rebar3_semver](https://github.com/Taure/rebar3_semver) | Which version bump does this change need? Diffs the public API |
+| [erlang-ci](https://github.com/Taure/erlang-ci) | Reusable GitHub Actions CI: tests, Dialyzer, eqWAlizer, SBOM, releases |
+| [proctor](https://github.com/Taure/proctor) | Split Common Test and EUnit runs across CI jobs by run time |
 
-Rebar3 plugins for development, testing, and deployment:
+## Also
 
-| Plugin | Description | Hex |
-|--------|-------------|-----|
-| [rebar3_nova](https://github.com/novaframework/rebar3_nova) | Code generators, dev server, route inspector | [![Hex](https://img.shields.io/hexpm/v/rebar3_nova.svg)](https://hex.pm/packages/rebar3_nova) |
-| [rebar3_kura](https://github.com/Taure/rebar3_kura) | Auto-generate migrations from schema changes | [![Hex](https://img.shields.io/hexpm/v/rebar3_kura.svg)](https://hex.pm/packages/rebar3_kura) |
-| [rebar3_fly](https://github.com/Taure/rebar3_fly) | Deploy Erlang releases to Fly.io | [![Hex](https://img.shields.io/hexpm/v/rebar3_fly.svg)](https://hex.pm/packages/rebar3_fly) |
-| [rebar3_stale](https://github.com/Taure/rebar3_stale) | Run only tests affected by code changes | — |
-| [rebar3_mutate](https://github.com/Taure/rebar3_mutate) | Mutation testing for Erlang | — |
-| [rebar3_audit](https://github.com/Taure/rebar3_audit) | Dependency vulnerability scanning | [![Hex](https://img.shields.io/hexpm/v/rebar3_audit.svg)](https://hex.pm/packages/rebar3_audit) |
-| [erlang-ci](https://github.com/Taure/erlang-ci) | Reusable GitHub Actions CI/CD workflows | — |
+[seki](https://github.com/Taure/seki) (circuit breakers and rate limiters) · [hikyaku](https://github.com/Taure/hikyaku) (email) · [rebar3_kura](https://github.com/Taure/rebar3_kura) (migrations from schema changes) · [opentelemetry_kura](https://github.com/Taure/opentelemetry_kura)
 
-## Observability
-
-| Project | Description | Hex |
-|---------|-------------|-----|
-| [opentelemetry_nova](https://github.com/novaframework/opentelemetry_nova) | OpenTelemetry instrumentation for Nova | [![Hex](https://img.shields.io/hexpm/v/opentelemetry_nova.svg)](https://hex.pm/packages/opentelemetry_nova) |
-| [opentelemetry_kura](https://github.com/Taure/opentelemetry_kura) | OpenTelemetry instrumentation for Kura | — |
-
-## Other
-
-- [erlang_secure_coding](https://github.com/Taure/erlang_secure_coding) — Interactive web-based curriculum for BEAM security
-- [nova_oidcc](https://github.com/novaframework/nova_oidcc) — OpenID Connect integration for Nova
-- [Widgrens IT](http://widgrensit.com)
+Experimental: [gakudan](https://github.com/Taure/gakudan) (multi-agent LLM orchestration) · [fuin](https://github.com/Taure/fuin) (MLS, RFC 9420; not independently audited) · [tsuzuki](https://github.com/Taure/tsuzuki) (durable gen_statem)
